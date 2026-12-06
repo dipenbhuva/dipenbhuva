@@ -8,41 +8,6 @@
   "days": [
     {
       "count": 0,
-      "date": "2025-11-30",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-01",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-02",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-03",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-04",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-05",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-06",
-      "level": 0
-    },
-    {
-      "count": 0,
       "date": "2025-12-07",
       "level": 0
     },
@@ -1857,15 +1822,19 @@
       "level": 1
     },
     {
-      "count": 0,
+      "count": 1,
       "date": "2026-12-05",
+      "level": 1
+    },
+    {
+      "count": 0,
+      "date": "2026-12-06",
       "level": 0
     }
   ],
-  "generated_at": "2026-12-05T15:41:28Z",
-  "longest_streak": 152,
+  "generated_at": "2026-12-06T15:43:04Z",
+  "longest_streak": 153,
   "monthly_totals": {
-    "2025-11": 0,
     "2025-12": 0,
     "2026-01": 55,
     "2026-02": 3,
@@ -1878,8 +1847,8 @@
     "2026-09": 280,
     "2026-10": 199,
     "2026-11": 166,
-    "2026-12": 19
+    "2026-12": 20
   },
-  "total_last_year": 2458,
+  "total_last_year": 2459,
   "username": "dipenbhuva"
 }
