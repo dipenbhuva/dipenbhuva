@@ -4,43 +4,8 @@
     "date": "2026-05-04",
     "level": 4
   },
-  "current_streak": 160,
+  "current_streak": 161,
   "days": [
-    {
-      "count": 0,
-      "date": "2025-12-07",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-08",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-09",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-10",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-11",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-12",
-      "level": 0
-    },
-    {
-      "count": 0,
-      "date": "2025-12-13",
-      "level": 0
-    },
     {
       "count": 0,
       "date": "2025-12-14",
@@ -1857,13 +1822,18 @@
       "level": 1
     },
     {
-      "count": 5,
+      "count": 6,
       "date": "2026-12-12",
+      "level": 1
+    },
+    {
+      "count": 2,
+      "date": "2026-12-13",
       "level": 1
     }
   ],
-  "generated_at": "2026-12-12T22:16:34Z",
-  "longest_streak": 160,
+  "generated_at": "2026-12-13T21:44:18Z",
+  "longest_streak": 161,
   "monthly_totals": {
     "2025-12": 0,
     "2026-01": 55,
@@ -1877,8 +1847,8 @@
     "2026-09": 280,
     "2026-10": 199,
     "2026-11": 166,
-    "2026-12": 51
+    "2026-12": 54
   },
-  "total_last_year": 2490,
+  "total_last_year": 2493,
   "username": "dipenbhuva"
 }
